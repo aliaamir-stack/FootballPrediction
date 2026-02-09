@@ -22,7 +22,6 @@ import base64
 
 warnings.filterwarnings('ignore')
 
-# Page configuration
 st.set_page_config(
     page_title="⚽ Football Player Performance Predictor",
     page_icon="⚽",
@@ -30,7 +29,6 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# Custom CSS for better styling
 st.markdown("""
 <style>
     .main-header {

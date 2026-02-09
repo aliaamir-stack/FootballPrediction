@@ -248,21 +248,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Plotly**: For the interactive visualizations
 - **Pandas**: For the data manipulation tools
 
-## 📞 Support
-
-If you encounter any issues or have questions:
-
-1. Check the [Issues](https://github.com/your-repo/issues) page
-2. Create a new issue with detailed information
-3. Include your data format and error messages
-
-## 🔄 Version History
-
-- **v1.0.0**: Initial release with basic prediction functionality
-- **v1.1.0**: Added team recognition and rivalry analysis
-- **v1.2.0**: Implemented confidence intervals and anomaly detection
-- **v1.3.0**: Enhanced UI and added advanced visualizations
-
 ---
 
 **⚽ Made with ❤️ for football analytics enthusiasts** 
